@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- This project ----
+# Credentials: never commit. .env.example is the template.
+.env
+!.env.example
+# Access token, chat id, alert state, Fyers logs, symbol cache
+data/

@@ -1,0 +1,7 @@
+python-telegram-bot[job-queue]>=21
+fyers-apiv3>=3.1
+pyotp>=2.9
+python-dotenv>=1.0
+requests>=2.31
+pandas>=2.0
+numpy>=1.24
